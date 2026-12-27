@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_vscode_shortcuts.png
 title: Triple your productivities by Visual studio code keyboard shortcuts
 date: 2022-03-08
 tags:

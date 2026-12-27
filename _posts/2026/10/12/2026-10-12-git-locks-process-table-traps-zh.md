@@ -1,7 +1,5 @@
 ---
 title: 开发者的至暗时刻：当Git锁成为进程表中的致命陷阱
-header:
-    image: /assets/images/bg_raw/BingWallpaper (11).jpg
 date: 2026-10-12
 tags:
  - git

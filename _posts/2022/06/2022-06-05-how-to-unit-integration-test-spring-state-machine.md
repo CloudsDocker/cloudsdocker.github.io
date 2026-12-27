@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_test_spring_state_machine.png
 title:  How to build unit/integration tests for Spring State Machine
 date: 2022-06-05
 tags:

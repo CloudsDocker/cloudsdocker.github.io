@@ -1,6 +1,4 @@
 ---
-header:
-  image: /assets/images/hd_kerberos.png
 title: "iPhone 连 WireGuard 无法访问内网？6 小时踩坑后，真凶竟是 Windows NAT 配置！"
 date: 2025-09-09
 tags:

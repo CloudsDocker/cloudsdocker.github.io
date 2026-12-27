@@ -1,7 +1,5 @@
 ---
 title: Cheap and flexible computing
-header:
-    image: /assets/images/Cheap_and_flexible_computing.jpg
 date: 2023-08-05
 tags:
 - CloudComputing

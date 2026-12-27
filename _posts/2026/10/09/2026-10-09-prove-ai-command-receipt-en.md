@@ -1,7 +1,5 @@
 ---
 title: Can You Prove the Command Your AI Told You to Run?
-header:
-    image: /assets/images/AI-basics-talk-about-searches.jpg
 date: 2026-10-09
 tags:
  - ai

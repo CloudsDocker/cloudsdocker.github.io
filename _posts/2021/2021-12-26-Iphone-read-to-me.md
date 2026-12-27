@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_iphone_screen_reader.jpeg
 title: Save my eyes, let your cell phone to read screen content to you
 date: 2021-12-26
 tags:

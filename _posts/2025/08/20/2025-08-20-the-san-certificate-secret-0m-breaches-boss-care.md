@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_geode_ordinal.png
 title:  The SAN Certificate Secret 10M breaches boss care
 date: 2025-08-20
 tags:

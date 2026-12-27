@@ -1,7 +1,5 @@
 ---
 title: Why "Make the Red Go Away" Is a Dangerous Objective Function
-header:
-    image: /assets/images/hd_git.png
 date: 2026-10-15
 tags:
  - devops

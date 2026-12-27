@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_magic_micronaut_jpa.jpg
 title:  bfs not only bfs for shortest path of maze
 date: 2025-09-10
 tags:

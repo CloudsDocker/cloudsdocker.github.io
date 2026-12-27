@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_containers.png
 title: Debug Stuck IntelliJ
 date: 2020-09-24
 tags:

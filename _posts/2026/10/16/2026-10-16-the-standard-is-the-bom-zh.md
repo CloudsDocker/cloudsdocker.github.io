@@ -1,7 +1,5 @@
 ---
 title: "标准是那份清单，不是那个命令"
-header:
-    image: /assets/images/hd_containers.png
 date: 2026-10-16
 tags:
  - tech

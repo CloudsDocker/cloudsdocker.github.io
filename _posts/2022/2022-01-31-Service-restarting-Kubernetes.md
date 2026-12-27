@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_booster_does3.png
 title:  Service restarting Kubernetes
 date: 2022-01-31
 tags:

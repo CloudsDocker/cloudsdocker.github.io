@@ -1,6 +1,5 @@
 ---
 header:
-    image: /assets/images/hd_rxjs.jpg
     alt: "Kubernetes YAML Best Practices"
 title: "Your Kubernetes YAML is All Wrong: What Senior Engineers Actually Look For"
 date: 2025-08-22

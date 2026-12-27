@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_geode_ordinal.png
 title: Git Reset与Git Restore：从菜鸟到大神的分水岭
 date: 2025-08-11
 tags:

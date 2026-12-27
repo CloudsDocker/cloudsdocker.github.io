@@ -1,7 +1,5 @@
 ---
 title: Mysql operator to extract JSON
-header:
-image: /assets/images/Something_about_authentication.jpg
 date: 2016-06-29
 tags:
 - mysql

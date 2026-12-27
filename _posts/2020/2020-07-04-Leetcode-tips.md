@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_leetcode_tips.jpg
 title: Tips about algorithm resolving from Leetcode
 date: 2022-03-09
 tags:

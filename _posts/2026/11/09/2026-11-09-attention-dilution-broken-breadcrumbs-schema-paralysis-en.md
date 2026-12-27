@@ -1,7 +1,5 @@
 ---
 title: Attention Dilution, the Broken Breadcrumb Trail, and Schema Paralysis in LLM Agents
-header:
-    image: /assets/images/hd_sql_auth.png
 date: 2026-11-09
 tags:
  - llm-agent

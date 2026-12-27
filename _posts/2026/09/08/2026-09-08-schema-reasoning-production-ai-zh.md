@@ -1,7 +1,5 @@
 ---
 title: 拆解大模型交付深水区：如何用 Schema 推理构建高确定性的 AI 工程体系
-header:
-    image: /assets/images/hd_iphone_screen_reader.jpeg
 date: 2026-09-08
 tags:
  - llm

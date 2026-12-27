@@ -1,7 +1,5 @@
 ---
 title: Les commentaires des photos ne s'affichent pas dans Google Maps.
-header:
-    image: /assets/images/GoogleMap_missing_FRA.jpg
 date: 2023-03-08
 tags:
  - Google

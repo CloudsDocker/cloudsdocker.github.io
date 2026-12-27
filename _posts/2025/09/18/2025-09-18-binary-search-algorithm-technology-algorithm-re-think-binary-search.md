@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_jpa_col.png
 title:  用了10年二分查找，直到被这个无序数组打脸，才发现自己一直理解错了
 date: 2025-09-18
 tags:

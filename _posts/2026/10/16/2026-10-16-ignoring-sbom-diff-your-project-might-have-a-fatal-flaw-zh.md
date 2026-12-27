@@ -1,7 +1,5 @@
 ---
 title: SBOM差异忽略？你的项目可能正面临致命漏洞！
-header:
-    image: /assets/images/know-git-symbolic-ref-as-guru.jpg
 date: 2026-10-16
 tags:
  - SBOM

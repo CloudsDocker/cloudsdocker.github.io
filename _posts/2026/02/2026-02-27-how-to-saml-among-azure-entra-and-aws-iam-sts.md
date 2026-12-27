@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_vscode_shortcuts.png
 title:  "Demystifying Cloud Native: SAML Federation, Container Security, and Firecracker MicroVMs"
 date: 2026-02-27
 tags:

@@ -1,7 +1,5 @@
 ---
 title: 'Under-the-Radar Tools for Senior Devs: Deep Dive into Neovim Config Tips'
-header:
-    image: /assets/images/bg_raw/BingWallpaper (21).jpg
 date: 2026-11-07
 tags:
  - neovim

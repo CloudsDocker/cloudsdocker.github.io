@@ -1,7 +1,5 @@
 ---
 title: Introduction to Generator Expressions in Python
-header:
-    image: /assets/images/Introduction_to_Generator_Expressions_in_Python.jpg
 date: 2023-06-27
 tags:
 - AI

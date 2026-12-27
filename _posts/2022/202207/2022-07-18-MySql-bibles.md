@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_mysql_bible.jpg
 title:  Scripts bible for MySql
 date: 2022-07-18
 tags:

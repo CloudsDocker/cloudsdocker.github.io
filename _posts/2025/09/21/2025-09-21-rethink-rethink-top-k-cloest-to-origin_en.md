@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_sdkman_omz.png
 title:  rethink rethink top k cloest to origin
 date: 2025-09-21
 tags:

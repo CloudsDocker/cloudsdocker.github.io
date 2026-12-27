@@ -1,7 +1,5 @@
 ---
 title: '云厂商技术支持部门的原话：元数据库删了，我们也恢复不了'
-header:
-    image: /assets/images/hd_mysql_bible.jpg
 date: 2026-09-30
 tags:
  - aws

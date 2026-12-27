@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_java_concurrency.jpg
 date: 2022-03-04
 title: Concurrency in Java
 layout: posts

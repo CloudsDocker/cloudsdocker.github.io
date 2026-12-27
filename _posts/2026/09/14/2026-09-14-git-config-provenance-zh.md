@@ -1,7 +1,5 @@
 ---
 title: 别只看 Git 配置值：用 Provenance 找出每一项配置的真正来源
-header:
-    image: /assets/images/bg_raw/BingWallpaper (17).jpg
 date: 2026-09-14
 tags:
  - git

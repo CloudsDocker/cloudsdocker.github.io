@@ -1,7 +1,5 @@
 ---
 title: 喂再多具身数据，大模型也烧不出类比之火
-header:
-    image: /assets/images/bg_raw/BingWallpaper (8).jpg
 date: 2026-09-26
 tags:
  - llm

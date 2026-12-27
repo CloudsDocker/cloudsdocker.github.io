@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_java_concurrency.jpg
 title:  NodePort service Why Your NodePort Service Will not Load What Production Actually Uses Instead
 date: 2025-08-19
 tags:

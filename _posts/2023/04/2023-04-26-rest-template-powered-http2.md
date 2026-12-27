@@ -1,7 +1,5 @@
 ---
 title: RestTemplate Powered Http2
-header:
-image: /assets/images/rest-template-powered-http2.jpg
 date: 2023-04-26
 tags:
 - Java

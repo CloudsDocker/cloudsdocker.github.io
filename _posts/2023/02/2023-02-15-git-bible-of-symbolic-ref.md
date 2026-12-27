@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/know-git-symbolic-ref-as-guru.jpg
 title:  Not just use git but know how git symbolic-ref work
 date: 2023-02-15
 tags:

@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_kerberos.png
 title:  NAT setup issue wireguard technology networking security WireGuard firewall configuration issues
 date: 2025-09-09
 tags:

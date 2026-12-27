@@ -1,6 +1,4 @@
 ---
-header:
-  image: /assets/images/hd_mysql_bible.jpg
 title: Secure Remote Desktop Access Windows via WSL and SSH Tunnel macOS
 date: 2025-08-18
 tags:

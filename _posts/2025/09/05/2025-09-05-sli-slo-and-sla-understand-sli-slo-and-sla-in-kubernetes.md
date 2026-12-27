@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_shortcuts.png
 title:  sli slo and sla understand sli slo and sla in kubernetes
 date: 2025-09-05
 tags:

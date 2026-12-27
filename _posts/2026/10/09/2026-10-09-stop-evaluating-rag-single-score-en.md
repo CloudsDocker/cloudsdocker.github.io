@@ -1,7 +1,5 @@
 ---
 title: Stop Evaluating Your RAG Pipeline as a Single Black Box
-header:
-    image: /assets/images/Python-expert-write-code-like-this.jpg
 date: 2026-10-09
 tags:
  - rag

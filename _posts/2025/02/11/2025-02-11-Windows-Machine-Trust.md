@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_algo_big_H.png
 title:  When Your Windows Machine Loses Trust - A Deep Dive into Domain Relationship Issues
 date: 2025-02-11
 tags:

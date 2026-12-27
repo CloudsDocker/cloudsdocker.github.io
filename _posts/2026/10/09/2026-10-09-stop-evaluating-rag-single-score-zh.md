@@ -1,7 +1,5 @@
 ---
 title: 95% 召回率的虚假繁荣
-header:
-    image: /assets/images/Python-expert-write-code-like-this.jpg
 date: 2026-10-09
 tags:
  - ai

@@ -1,7 +1,5 @@
 ---
 title: 'The Chat UI Is Not Your AI Gateway: Rethinking the Agent Entry Point'
-header:
-    image: /assets/images/bg_raw/BB1msMIs.jpg
 date: 2026-10-06
 tags:
  - architecture

@@ -1,7 +1,5 @@
 ---
 title: 5 步搭建 macOS Cursor CLI Pager：让长输出真正可读、可搜、可控
-header:
-    image: /assets/images/hd_groovy.jpg
 date: 2026-09-09
 tags:
  - cursor

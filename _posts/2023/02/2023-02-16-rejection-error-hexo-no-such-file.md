@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hexo-rejection-error-no-such-file-or-directory.jpg
 title:  Fix rejection error in Hexo
 date: 2023-02-14
 tags:

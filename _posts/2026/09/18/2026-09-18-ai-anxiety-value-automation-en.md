@@ -1,7 +1,5 @@
 ---
 title: 'What AI Anxiety Really Means: The Fight to Prove Your Value in an Automated World'
-header:
-    image: /assets/images/bg_raw/BingWallpaper (10).jpg
 date: 2026-09-18
 tags:
  - ai

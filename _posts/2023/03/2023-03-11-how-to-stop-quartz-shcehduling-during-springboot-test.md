@@ -1,7 +1,5 @@
 ---
 title: how-to-stop-quartz-scheduling-during-springboot-test
-header:
-    image: /assets/images/GoogleMap_missing_JPN.jpg
 date: 2023-03-18
 tags:
 - JFR

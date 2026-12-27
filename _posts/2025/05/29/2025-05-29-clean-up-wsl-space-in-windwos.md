@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_geode_ordinal.png
 title:  WSL ubuntu used too much spaces to use in my windows
 date: 2025-05-29
 tags:

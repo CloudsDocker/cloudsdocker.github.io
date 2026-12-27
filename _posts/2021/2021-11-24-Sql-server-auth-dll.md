@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_sql_auth.png
 title: SQLServer Error about This driver is not configured for integrated authentication
 date: 2021-11-24
 tags:

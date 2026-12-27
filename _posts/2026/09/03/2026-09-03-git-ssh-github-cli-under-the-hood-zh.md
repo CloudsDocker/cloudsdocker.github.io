@@ -1,7 +1,5 @@
 ---
 title: 别再盲目复制粘贴了：彻底搞懂 Git、SSH 与 GitHub CLI 的底层连接奥秘
-header:
-    image: /assets/images/hd_mac_tips.jpg
 date: 2026-09-03
 tags:
  - git

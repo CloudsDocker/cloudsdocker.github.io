@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_kubenetes_bamboo_deployment.png
 title:  Bamboo pipeline deployment failure caused by Kubenetes Finalizer
 date: 2022-05-25
 tags:

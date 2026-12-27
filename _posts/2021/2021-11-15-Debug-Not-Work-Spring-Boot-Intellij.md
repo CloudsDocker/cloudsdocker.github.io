@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_FirstCliff.jpg
 title: Debug of SpringBoot run not working in IntelliJ
 date: 2021-11-15
 tags:

@@ -1,7 +1,5 @@
 ---
 title: A Green Check Can Mean Nothing Ran
-header:
-    image: /assets/images/bg_raw/BingWallpaper (16).jpg
 date: 2026-09-24
 tags:
  - git

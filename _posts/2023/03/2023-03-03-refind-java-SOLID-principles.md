@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/refind-java-SOLID-principles.jpg
 title: Refind Java Solid Principles
 date: 2023-03-01
 tags:

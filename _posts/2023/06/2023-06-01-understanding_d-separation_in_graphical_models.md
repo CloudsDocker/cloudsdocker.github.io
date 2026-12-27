@@ -1,7 +1,5 @@
 ---
 title: Understanding d-Separation in Graphical Models
-header:
-    image: /assets/images/understanding_d-separation_in_graphical_models.jpg
 date: 2023-06-01
 tags:
 - AI

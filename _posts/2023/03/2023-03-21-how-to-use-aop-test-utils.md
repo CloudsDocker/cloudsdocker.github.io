@@ -1,8 +1,6 @@
 ---
 title: How To Use Aop Test Utils.jpg
 
-header:
-    image: /assets/images/GoogleMap_missing_JPN.jpg
 date: 2023-03-21
 tags:
 - AOP

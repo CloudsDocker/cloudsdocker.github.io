@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_mvn_skip_tests.png
 title:  Linux Command-Line Tricks That Will Make You Feel Like a Power User  🚀
 date: 2025-08-06
 tags:

@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_ruby_tips.jpg
 title:  Ruby from zero to hero
 date: 2022-03-13
 tags:

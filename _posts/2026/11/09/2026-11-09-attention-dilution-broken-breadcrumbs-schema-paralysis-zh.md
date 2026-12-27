@@ -1,8 +1,6 @@
 ---
 title: 大模型的注意力机制衰减（Recency Bias & Attention Dilution），“协议面包屑断裂” (Broken Breadcrumb Trail)
   与 Schema 瘫痪
-header:
-    image: /assets/images/hd_sql_auth.png
 date: 2026-11-09
 tags:
  - llm-agent

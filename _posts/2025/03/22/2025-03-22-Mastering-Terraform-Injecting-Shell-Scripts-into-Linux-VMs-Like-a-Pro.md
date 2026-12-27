@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_cpu_system_info_aws.jpg
 title:  Mastering-Terraform Injecting-Shell-Scripts-into-Linux-VMs-Like-a-Pro
 date: 2025-03-22
 tags:

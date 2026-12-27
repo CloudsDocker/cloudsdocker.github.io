@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_vscode_shortcuts.png
 title:  String String process effectively
 date: 2025-10-12
 tags:

@@ -1,7 +1,5 @@
 ---
 title: 你能在 60 秒内找出“该你审、已阻塞、快过期”的所有 PR 吗？
-header:
-    image: /assets/images/bg_raw/BingWallpaper (11).jpg
 date: 2026-10-01
 tags:
  - github-cli

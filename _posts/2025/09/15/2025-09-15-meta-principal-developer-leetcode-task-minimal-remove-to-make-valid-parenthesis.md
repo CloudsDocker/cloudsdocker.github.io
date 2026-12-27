@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_intteliJ_tips.png
 title:  技术面试的"照妖镜"：一道删除括号题，瞬间暴露普通程序员与资深开发者的思维差距
 date: 2025-09-15
 tags:

@@ -1,7 +1,5 @@
 ---
 title: "三行代码背后的宇宙：当美军封锁霍尔木兹海峡，你的系统能扛住吗？"
-header:
-    image: /assets/images/swan.jpg
 date: 2026-04-14
 tags:
  - security

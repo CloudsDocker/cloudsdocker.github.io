@@ -1,7 +1,5 @@
 ---
 title: "Cognitive Scaffolding: The Unseen Clockwork of AI Memory and Skills | 认知脚手架：揭秘大模型“记忆”与“技能”的幕后黑盒"
-header:
-    image: /assets/images/hd_state_machine.png
 date: 2026-04-20
 tags:
 - AI

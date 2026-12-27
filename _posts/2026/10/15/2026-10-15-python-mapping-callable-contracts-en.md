@@ -1,7 +1,5 @@
 ---
 title: "Are You Using Dicts Correctly, or Just Guessing?"
-header:
-    image: /assets/images/docker-commands-bible.jpg
 date: 2026-10-15
 tags:
  - python

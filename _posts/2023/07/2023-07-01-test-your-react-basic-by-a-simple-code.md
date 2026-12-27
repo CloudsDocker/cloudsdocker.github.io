@@ -1,7 +1,5 @@
 ---
 title: Understanding React export a Component
-header:
-    image: /assets/images/understanding_d-separation_in_graphical_models.jpg
 date: 2023-07-06
 tags:
 - JavaScript

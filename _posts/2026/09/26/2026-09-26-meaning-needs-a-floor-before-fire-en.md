@@ -1,7 +1,5 @@
 ---
 title: Meaning Needs a Floor Before It Can Catch Fire
-header:
-    image: /assets/images/bg_raw/BingWallpaper (8).jpg
 date: 2026-09-26
 tags:
  - machine-learning

@@ -1,7 +1,5 @@
 ---
 title: 'Taming the Chaos: The Hidden Power of Schema Reasoning in Production AI'
-header:
-    image: /assets/images/hd_iphone_screen_reader.jpeg
 date: 2026-09-08
 tags:
  - llm

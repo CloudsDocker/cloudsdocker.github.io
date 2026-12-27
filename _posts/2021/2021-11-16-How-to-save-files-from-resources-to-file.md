@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_FirstCliff.jpg
 title: How to copy files from resources folder in jar and save to a file
 date: 2021-11-15
 tags:

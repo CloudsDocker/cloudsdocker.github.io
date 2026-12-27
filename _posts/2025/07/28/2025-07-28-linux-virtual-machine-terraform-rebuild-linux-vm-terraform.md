@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_mvn_skip_tests.png
 title:  linux virtual machine terraform rebuild Linux VM Terraform
 date: 2025-07-28
 tags:

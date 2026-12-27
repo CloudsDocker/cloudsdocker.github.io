@@ -1,7 +1,5 @@
 ---
 title: 'Thin Runtime, Strong Guardrails: How We Built an AST Sandbox for AI Workflows'
-header:
-    image: /assets/images/hd_aws_certificat.png
 date: 2026-09-08
 tags:
  - ai-agents

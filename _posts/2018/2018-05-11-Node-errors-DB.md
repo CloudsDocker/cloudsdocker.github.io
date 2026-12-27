@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_nodejs_faq.png
 date: 2022-03-09
 title: Solution center for Node errors 
 tags:

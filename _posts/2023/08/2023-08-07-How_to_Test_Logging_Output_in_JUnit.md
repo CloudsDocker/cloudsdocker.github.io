@@ -1,7 +1,5 @@
 ---
 title: How to Test Logging Output in JUnit
-header:
-    image: /assets/images/How_to_Test_Logging_Output_in_JUnit.jpg
 date: 2023-08-07
 tags:
 - Programming

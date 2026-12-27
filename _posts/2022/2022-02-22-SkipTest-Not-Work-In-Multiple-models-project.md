@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_mvn_skip_tests.png
 title:  SkipTest-Not-Work-In-Multiple-models-project
 date: 2022-02-02
 tags:

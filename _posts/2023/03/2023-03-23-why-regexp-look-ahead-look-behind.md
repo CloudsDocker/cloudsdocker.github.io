@@ -1,7 +1,5 @@
 ---
 title: Understanding Lookbehind and Lookahead in Regular Expressions for Efficient Text Processing
-header:
-    image: /assets/images/why-regexp-look-ahead-look-behind.jpg
 date: 2023-03-20
 tags:
  - RegularExpression

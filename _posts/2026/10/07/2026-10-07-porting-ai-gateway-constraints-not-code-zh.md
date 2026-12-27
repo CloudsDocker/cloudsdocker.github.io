@@ -1,7 +1,5 @@
 ---
 title: AI 网关部署脚本里那段 90 秒的 sleep，藏着最致命的合规红线
-header:
-    image: /assets/images/expect-script-is-your-secret-to-productivity.jpg
 date: 2026-10-07
 tags:
  - llm

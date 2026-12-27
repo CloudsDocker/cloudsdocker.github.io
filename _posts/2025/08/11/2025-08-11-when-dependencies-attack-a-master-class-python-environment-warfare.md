@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_mac_tips.jpg
 title:  When Dependencies Attack A Master Class Python Environment Warfare
 date: 2025-08-11
 tags:

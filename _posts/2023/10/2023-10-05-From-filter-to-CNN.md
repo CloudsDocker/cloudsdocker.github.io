@@ -1,7 +1,5 @@
 ---
 title: From filter to CNN (Convolutional Network)
-header:
-    image: /assets/images/from_filter_to_cnn.png
 date: 2023-10-05
 tags:
 - CNN

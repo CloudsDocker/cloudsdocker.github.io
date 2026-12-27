@@ -1,7 +1,5 @@
 ---
 title: 揭秘包管理底层的幽灵：“谁陷害了IDNA”与不为人知的两阶段锁死局
-header:
-    image: /assets/images/bg/asdfasdf.jpg
 date: 2026-10-07
 tags:
  - pipenv

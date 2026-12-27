@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_mvn_skip_tests.png
 title:  The Developer Complete Guide to Mastering Wildcards From Confusion to Command Line Mastery
 date: 2025-08-08
 tags:

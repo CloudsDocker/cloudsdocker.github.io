@@ -1,7 +1,5 @@
 ---
 title: 别再把聊天界面当作 AI 网关：下一代 Agent 系统的入口正在重构
-header:
-    image: /assets/images/bg_raw/BingWallpaper (5).png
 date: 2026-10-06
 tags:
  - architecture

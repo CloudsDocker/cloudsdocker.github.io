@@ -1,7 +1,5 @@
 ---
 title: "Could not write JSON: Value out of range. Value: \"xxxxx\" Radix:10"
-header:
-  image: /assets/images/hd_json_mapping_error.png
 date: 2022-05-08
 tags:
   - Jackson

@@ -1,7 +1,5 @@
 ---
 title: Prompt 的 77%，为什么还不够发布
-header:
-    image: /assets/images/bg_raw/BingWallpaper (12).jpg
 date: 2026-10-22
 tags:
  - llm

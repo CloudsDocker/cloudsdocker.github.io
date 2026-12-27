@@ -1,7 +1,5 @@
 ---
 title: '`DeleteEnvironment` 比 `UpdateEnvironment` 更诚实'
-header:
-    image: /assets/images/bg_raw/BingWallpaper (6).jpg
 date: 2026-09-28
 tags:
  - aws

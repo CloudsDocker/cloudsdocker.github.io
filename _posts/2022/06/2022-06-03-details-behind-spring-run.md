@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_spring_boot_run_magic.png
 title:  Magic after maven target spring-boot-run
 date: 2022-06-03
 tags:

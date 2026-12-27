@@ -1,7 +1,5 @@
 ---
 title: 框架不是架构：为什么照抄 Demo 会成为 AI Agent 生产系统的千倍放大器？
-header:
-    image: /assets/images/hd_containers.png
 date: 2026-10-23
 tags:
  - ai

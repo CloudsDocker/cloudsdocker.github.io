@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_magic_micronaut_jpa.jpg
 title:  Magic-in-Micronaut-JPA
 date: 2022-12-30
 tags:

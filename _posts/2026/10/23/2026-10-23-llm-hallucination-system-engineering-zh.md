@@ -1,7 +1,5 @@
 ---
 title: 大模型“幻觉”不是 Bug，而是概率模型的固有特性：全生命周期工程治理与 SME 进阶实战
-header:
-    image: /assets/images/hd_state_machine.png
 date: 2026-10-23
 tags:
  - llm

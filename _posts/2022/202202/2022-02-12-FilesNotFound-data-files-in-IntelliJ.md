@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_FileNotFoundException.png
 title:  FileNotFound Exception when loading  data file in IntelliJ
 date: 2022-02-12
 tags:

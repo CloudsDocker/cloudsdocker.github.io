@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_wait_in_java.png
 title:  前缀和算法 从基础实现到系统思维的演进
 date: 2025-10-14
 tags:

@@ -1,7 +1,5 @@
 ---
 title: 你不了解的word press 的 preview nonce
-header:
-    image: /assets/images/Deep_dive_for_word_press_preview_nonce.jpg
 date: 2024-01-24
 tags:
 - WordPress

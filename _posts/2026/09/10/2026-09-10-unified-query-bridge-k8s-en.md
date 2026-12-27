@@ -1,7 +1,5 @@
 ---
 title: 'Beyond pod orchestration: building the unified query bridge with K8s'
-header:
-    image: /assets/images/hd_mvn_skip_tests.png
 date: 2026-09-10
 tags:
  - kubernetes

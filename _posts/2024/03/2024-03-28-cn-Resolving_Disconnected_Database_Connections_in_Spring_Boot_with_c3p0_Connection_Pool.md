@@ -1,7 +1,5 @@
 ---
 title: 使用 c3p0 连接池解决 Spring Boot 中断的数据库连接问题（解决 Spring Boot 中断的数据库连接问题）
-header:
-    image: /assets/images/2024/2024_03_28.jpg
 date: 2024-03-28
 tags:
 - Java

@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/fat_jar_spring_boot.png
 title:  One page to cover most commonly found errors for fat jar in SpringBoot
 date: 2022-04-22
 tags:

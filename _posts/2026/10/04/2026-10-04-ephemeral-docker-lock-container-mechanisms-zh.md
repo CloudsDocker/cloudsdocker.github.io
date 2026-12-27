@@ -1,7 +1,5 @@
 ---
 title: 为什么顶尖团队的 CI 脚本里总有这样一条 Docker 命令？
-header:
-    image: /assets/images/bg_raw/BingWallpaper (4).png
 date: 2026-10-04
 tags:
  - docker

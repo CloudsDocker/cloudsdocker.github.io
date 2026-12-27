@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_state_machine.png
 title:  meta principal developer longest increase sequence LIS leetcode task
 date: 2025-09-14
 tags:

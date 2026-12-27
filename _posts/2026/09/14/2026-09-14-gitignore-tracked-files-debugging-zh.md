@@ -1,7 +1,5 @@
 ---
 title: 为什么我明明写了 .gitignore，文件还是被 Git 提交了？
-header:
-    image: /assets/images/bg_raw/BingWallpaper (5).jpg
 date: 2026-09-14
 tags:
  - git

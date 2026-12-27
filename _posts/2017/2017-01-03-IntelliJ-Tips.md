@@ -1,7 +1,5 @@
 ---
 layout: single
-header:
-    image: /assets/images/hd_intellij_tips.png
 title: IntelliJ Tips to boost your productivity 10 times
 date: 2022-03-11
 tags:

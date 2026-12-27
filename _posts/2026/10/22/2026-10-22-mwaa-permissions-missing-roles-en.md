@@ -1,7 +1,5 @@
 ---
 title: 'Three Doors to MWAA Permissions: A Deep Dive into Missing Roles'
-header:
-    image: /assets/images/bg/20251014_150500.jpg
 date: 2026-10-22
 tags:
  - airflow

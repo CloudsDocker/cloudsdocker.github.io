@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_groovy.jpg
 title:  Everything you'd know for Groovy interviews
 date: 2022-03-12
 tags:

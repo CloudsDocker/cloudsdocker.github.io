@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_sql_auth.png
 title:  从取经到代码：如何在大厂面试中攻克 Binary Tree Vertical Order Traversal
 date: 2025-09-16
 tags:

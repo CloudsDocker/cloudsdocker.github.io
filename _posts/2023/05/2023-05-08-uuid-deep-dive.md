@@ -1,7 +1,5 @@
 ---
 title: UUID deep dive
-header:
-    image: /assets/images/uuid-deep-div.jpg
 date: 2023-05-08
 tags:
 - AI

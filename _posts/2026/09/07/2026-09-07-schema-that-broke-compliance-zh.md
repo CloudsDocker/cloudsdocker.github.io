@@ -1,7 +1,5 @@
 ---
 title: 从0到1构建智能系统：心智模型与工程实践
-header:
-    image: /assets/images/hd_groovy.jpg
 date: 2026-09-07
 tags:
  - rag-system

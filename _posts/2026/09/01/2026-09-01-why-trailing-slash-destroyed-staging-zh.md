@@ -1,7 +1,5 @@
 ---
 title: 为什么你加了一个斜杠，整个目录的文件就被清空了？
-header:
-    image: /assets/images/why_use_mid=(low_+_high)_div_2_but_not_(high-low)_div_2.jpg
 date: 2026-09-01
 tags:
  - unix

@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_mvn_skip_tests.png
 title:  Solving the 403 Forbidden Nightmare - Git Cloning in SAML-Enforced Organizations
 date: 2025-04-01
 tags:

@@ -1,7 +1,5 @@
 ---
 title: 'Under the Hood of `git push`: How SSH, Keys, and `gh` Actually Work Together'
-header:
-    image: /assets/images/HD_google_map_no_reviews_huawai.jpg
 date: 2026-09-03
 tags:
  - git

@@ -1,7 +1,5 @@
 ---
 title: 排查的终点，是让排查消失：一夜四次 GPU 翻车实录
-header:
-    image: /assets/images/hd_cpu_system_info_aws.jpg
 date: 2026-09-16
 tags:
  - llm

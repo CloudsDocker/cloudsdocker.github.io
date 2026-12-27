@@ -1,7 +1,5 @@
 ---
 title: "你真的懂 Python 类型映射吗？还是只是在滥用 Dict？"
-header:
-    image: /assets/images/docker-commands-bible.jpg
 date: 2026-10-15
 tags:
  - python

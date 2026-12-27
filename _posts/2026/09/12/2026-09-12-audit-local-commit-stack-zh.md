@@ -1,7 +1,5 @@
 ---
 title: 别再闭眼 git push 了：不审阅本地提交的团队迟早遭遇生产灾难
-header:
-    image: /assets/images/2024/05/17/header.jpg
 date: 2026-09-12
 tags:
  - git

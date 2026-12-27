@@ -1,7 +1,5 @@
 ---
 title: 'Pre‑Commit Security: A Deep Dive into Gitleaks'
-header:
-    image: /assets/images/bg_raw/BB1msB1N.jpg
 date: 2026-10-06
 tags:
  - gitleaks

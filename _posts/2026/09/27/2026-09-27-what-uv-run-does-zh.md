@@ -1,7 +1,5 @@
 ---
 title: 跑一次 uv run，看看锁文件会不会动
-header:
-    image: /assets/images/bg/erqwefadf.jpg
 date: 2026-09-27
 tags:
  - python

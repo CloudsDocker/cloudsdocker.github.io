@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_jpa_springdata.png
 title:  A taste of GraphQL
 date: 2022-03-02
 tags:

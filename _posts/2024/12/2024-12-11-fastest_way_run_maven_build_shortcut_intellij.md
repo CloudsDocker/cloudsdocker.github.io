@@ -1,7 +1,5 @@
 ---
 title: The Curious Case of Azure Key Vault Defender Alerts - When Security Settings Play Hide and Seek
-header:
-    image: /assets/images/2024/04/04/header.jpg
 date: 2024-04-04
 tags:
 - Java

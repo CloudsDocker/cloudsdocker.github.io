@@ -1,7 +1,5 @@
 ---
 title: How SBOM Diff Exposes the Silent Killer in Your Supply Chain
-header:
-    image: /assets/images/refind-java-concurrency.jpg
 date: 2026-10-16
 tags:
  - tech

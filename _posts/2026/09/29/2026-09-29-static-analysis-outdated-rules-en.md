@@ -1,7 +1,5 @@
 ---
 title: Is Your Static Analysis Tool Still Using Outdated Rules?
-header:
-    image: /assets/images/bg/asdfasdfsadf.jpg
 date: 2026-09-29
 tags:
  - python

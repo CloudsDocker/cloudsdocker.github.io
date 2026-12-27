@@ -1,7 +1,5 @@
 ---
 title: "The Curious Case of 'localhost' vs '127.0.0.1' in MySQL Connections"
-header:
-    image: /assets/images/BangkokCircle_ROW8678634220_UHD.jpg
 date: 2023-06-17
 tags:
 - AI

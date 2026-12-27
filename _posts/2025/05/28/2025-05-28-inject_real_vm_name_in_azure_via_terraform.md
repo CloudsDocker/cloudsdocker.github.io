@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_geode_ordinal.png
 title:  How to Pass the Real Azure VM Name to Your Linux App—Even When $HOSTNAME Fails
 date: 2025-05-27
 tags:

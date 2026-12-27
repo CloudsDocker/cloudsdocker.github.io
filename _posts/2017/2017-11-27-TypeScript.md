@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_typescript.jpg
 date: 2022-03-08
 title: TypeScript noteworthy notes
 tags:

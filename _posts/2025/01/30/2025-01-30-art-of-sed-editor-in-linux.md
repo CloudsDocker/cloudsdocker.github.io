@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_mvn_skip_tests.png
 title:  The Art of Text Processing - A Deep Dive into sed Commands
 date: 2025-01-30
 tags:

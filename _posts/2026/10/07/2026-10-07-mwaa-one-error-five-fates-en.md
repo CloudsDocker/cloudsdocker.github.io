@@ -1,7 +1,5 @@
 ---
 title: One Error, Five Fates — Anatomy of MWAA Plugin Loading
-header:
-    image: /assets/images/how_to_save_expect_script_run_output_to_file_locally.jpg
 date: 2026-10-07
 tags:
  - airflow

@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_booster_does3.png
 title:  细糠长文：为什么你的OpenVPN总是炸？我用血泪教训总结了这份避坑指南
 date: 2025-08-31
 tags:

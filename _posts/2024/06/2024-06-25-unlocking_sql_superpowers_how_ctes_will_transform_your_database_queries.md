@@ -1,7 +1,5 @@
 ---
 title: "Unlocking SQL Superpowers-> How CTEs Will Transform Your Database Queries"
-header:
-    image: /assets/images/2024/04/04/header.jpg
 date: 2024-05-01
 tags:
 - SQL

@@ -1,7 +1,5 @@
 ---
 title: "离职三个月后，我的私人仓库还挂着前公司的邮箱"
-header:
-    image: /assets/images/hd_git.png
 date: 2026-08-12
 tags:
  - git

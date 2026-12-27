@@ -1,7 +1,5 @@
 ---
 title: 别再给 Windows 配端口转发了：把 WSL2 变成独立的 Tailnet 节点
-header:
-    image: /assets/images/bg/adfasdfasdf.jpg
 date: 2026-09-26
 tags:
  - wsl2

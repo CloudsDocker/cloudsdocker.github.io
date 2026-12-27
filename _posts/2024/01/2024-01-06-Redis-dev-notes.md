@@ -1,7 +1,5 @@
 ---
 title: Notes and pitfalls for redis development
-header:
-    image: /assets/images/refind-java-SOLID-principles.jpg
 date: 2024-01-06
 tags:
 - Networking

@@ -1,7 +1,5 @@
 ---
 title: The 5-Step macOS Pager Setup That Makes Cursor CLI Output Usable Again
-header:
-    image: /assets/images/hd_groovy.jpg
 date: 2026-09-09
 tags:
  - cursor

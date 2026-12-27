@@ -1,7 +1,5 @@
 ---
 title: 洞悉AI风险，守护数据安全：构建风险 gates 的策略
-header:
-    image: /assets/images/hd_vscode_shortcuts.png
 date: 2026-11-02
 tags:
  - ai-engineering

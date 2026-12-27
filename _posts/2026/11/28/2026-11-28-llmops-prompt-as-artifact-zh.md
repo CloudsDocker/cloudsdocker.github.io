@@ -1,7 +1,5 @@
 ---
 title: LLMOps 实战：将 Prompt 视为发布物而非字符串常量
-header:
-    image: /assets/images/hd_header.jpg
 date: 2026-11-28
 tags:
  - llmops

@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_spring_boot_run_magic.png
 title:  Azure Linux VMs Troubleshooting Application-Consistent Backup Azure Linux VMs
 date: 2025-08-20
 tags:

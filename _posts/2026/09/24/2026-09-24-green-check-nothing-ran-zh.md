@@ -1,7 +1,5 @@
 ---
 title: 你的发布检查，验证的是事实还是空结果？
-header:
-    image: /assets/images/bg_raw/BingWallpaper (16).jpg
 date: 2026-09-24
 tags:
  - git

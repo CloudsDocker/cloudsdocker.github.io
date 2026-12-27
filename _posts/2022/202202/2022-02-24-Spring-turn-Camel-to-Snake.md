@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_jpa_col.png
 title:  Why Spring turn a column name from camelNaming to snake_Naming
 date: 2022-02-24
 tags:

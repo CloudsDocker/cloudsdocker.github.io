@@ -1,7 +1,5 @@
 ---
 title: why use mid = (low + high) // 2 but not (high-low)//2
-header:
-    image: /assets/images/why_use_mid=(low_+_high)_div_2_but_not_(high-low)_div_2.jpg
 date: 2023-06-29
 tags:
 - AI

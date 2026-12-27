@@ -1,8 +1,6 @@
 ---
 title: 'Hallucination Isn''t a Bug, It''s a Feature: The Full-Lifecycle Systems Engineering
   Playbook'
-header:
-    image: /assets/images/hd_state_machine.png
 date: 2026-10-23
 tags:
  - llm

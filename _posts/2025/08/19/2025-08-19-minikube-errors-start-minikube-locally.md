@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_magic_micronaut_jpa.jpg
 title:  minikube errors start minikube locally
 date: 2025-08-19
 tags:

@@ -1,7 +1,5 @@
 ---
 title: what is StrictHostKeyChecking in ssh
-header:
-    image: /assets/images/GoogleMap_missing_JPN.jpg
 date: 2023-04-06
 tags:
 - ssh

@@ -1,7 +1,5 @@
 ---
 title: 'never blindly push: audit your local commit stack first'
-header:
-    image: /assets/images/2024/05/17/header.jpg
 date: 2026-09-12
 tags:
  - git

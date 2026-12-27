@@ -1,7 +1,5 @@
 ---
 title: 花冠不败是幻觉，山静日长是出路——天人五衰与中年职场人的系统性逆转
-header:
-    image: /assets/images/swan.jpg
 date: 2026-04-17
 tags:
  - philosophy

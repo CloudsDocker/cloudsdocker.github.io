@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_nodejs_faq.png
 title:  字符串加法算法深度解析 从错误到正确的思维进化之路
 date: 2025-09-23
 tags:

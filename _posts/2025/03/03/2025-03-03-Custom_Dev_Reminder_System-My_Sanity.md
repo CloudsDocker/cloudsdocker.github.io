@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/GoogleMap_missing_JPN.jpg
 title:  Custom Dev Reminder System My Sanity
 date: 2025-03-03
 tags:

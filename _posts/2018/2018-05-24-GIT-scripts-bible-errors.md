@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/git_bible.png
 title: GIT useful scripts or error solutions
 tags:
 - DevOps

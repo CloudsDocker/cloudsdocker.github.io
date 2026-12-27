@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_linux_tips.jpg
 date: 2022-03-03
 layout: posts
 title: Linux Tips

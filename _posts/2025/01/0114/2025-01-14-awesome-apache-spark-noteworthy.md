@@ -1,7 +1,5 @@
 ---
 title: Understanding Spark Shuffle Performance - A Deep Dive into Memory Management
-header:
-    image: /assets/images/swan.jpg
 date: 2025-01-14
 tags:
  - news

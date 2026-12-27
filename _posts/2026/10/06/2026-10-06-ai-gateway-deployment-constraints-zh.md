@@ -1,7 +1,5 @@
 ---
 title: 10 大关键技术，助你快速落地 AI 门户
-header:
-    image: /assets/images/bg_raw/BB1msDTo.jpg
 date: 2026-10-06
 tags:
  - architecture

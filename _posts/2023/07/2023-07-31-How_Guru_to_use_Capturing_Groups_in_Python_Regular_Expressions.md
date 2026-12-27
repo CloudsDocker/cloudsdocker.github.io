@@ -1,7 +1,5 @@
 ---
 title: How Guru to use Capturing Groups in Python Regular Expressions
-header:
-    image: /assets/images/How_Guru_to_use_Capturing_Groups_in_Python_Regular_Expressions.jpg
 date: 2023-07-31
 tags:
 - Software Engineering

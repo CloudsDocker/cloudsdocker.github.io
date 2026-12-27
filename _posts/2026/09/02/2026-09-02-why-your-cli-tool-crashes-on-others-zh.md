@@ -1,7 +1,5 @@
 ---
 title: 从“能跑就行”到“优雅好用”：优秀 CLI 工具的幕后设计秘诀
-header:
-    image: /assets/images/hd_java_deep_notes.png
 date: 2026-09-02
 tags:
  - python

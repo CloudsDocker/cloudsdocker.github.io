@@ -1,7 +1,5 @@
 ---
 title: 正则与 Markdown：你真的在玩“打地鼠”吗？
-header:
-    image: /assets/images/bg_raw/BingWallpaper (24).jpg
 date: 2026-11-16
 tags:
  - 正则表达式

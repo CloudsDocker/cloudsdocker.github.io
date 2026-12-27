@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_state_machine.png
 title:  Everything you'd know about state machine for interviews
 date: 2022-03-09
 tags:

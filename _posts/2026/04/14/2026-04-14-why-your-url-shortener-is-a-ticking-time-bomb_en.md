@@ -1,7 +1,5 @@
 ---
 title: Why Your URL Shortener Is a Ticking Time Bomb (And Most Devs Don't Even Know It)
-header:
-    image: /assets/images/swan.jpg
 date: 2026-04-14
 tags:
  - security

@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_algo_big_H.png
 title:  deep dive NR and FNR in linux awk command
 date: 2025-02-02
 tags:

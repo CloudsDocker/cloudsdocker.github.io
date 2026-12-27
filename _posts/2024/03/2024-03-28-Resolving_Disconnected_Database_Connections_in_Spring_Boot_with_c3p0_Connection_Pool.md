@@ -1,7 +1,5 @@
 ---
 title: Resolving Disconnected Database Connections in Spring Boot with c3p0 Connection Pool
-header:
-    image: /assets/images/2024/2024_03_28.jpg
 date: 2024-03-28
 tags:
 - Java

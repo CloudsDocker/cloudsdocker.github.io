@@ -1,7 +1,5 @@
 ---
 title: 'Stop Port-Forwarding Through Windows: Give WSL2 Its Own Tailscale Node'
-header:
-    image: /assets/images/bg/adfasdfasdf.jpg
 date: 2026-09-26
 tags:
  - wsl2

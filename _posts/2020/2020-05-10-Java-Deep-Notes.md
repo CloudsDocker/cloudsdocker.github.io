@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_java_deep_notes.png
 date: 2022-02-09
 title: Java Deep Notes
 tags:

@@ -1,7 +1,5 @@
 ---
 title: "Why Does Changing One ConfigMap Restart Your Entire Airflow Cluster?"
-header:
-    image: /assets/images/2024/05/17/header.jpg
 date: 2026-08-13
 tags:
  - kubernetes

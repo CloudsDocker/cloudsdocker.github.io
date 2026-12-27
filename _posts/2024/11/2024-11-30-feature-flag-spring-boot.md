@@ -1,7 +1,5 @@
 ---
 title: The Great Migration -- Moving Azure Web App and App Service Plan Across Subscriptions
-header:
-    image: /assets/images/refind-java-SOLID-principles.jpg
 date: 2024-11-30
 tags:
 - Networking

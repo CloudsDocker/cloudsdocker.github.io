@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_jpa_springdata.png
 title:  What's inside magic in Spring Data JPA
 date: 2022-02-25
 tags:

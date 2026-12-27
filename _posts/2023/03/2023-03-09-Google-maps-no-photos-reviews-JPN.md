@@ -1,7 +1,5 @@
 ---
 title: Google マップ内の写真のコメントが表示されない
-header:
-    image: /assets/images/GoogleMap_missing_JPN.jpg
 date: 2023-03-09
 tags:
  - Google

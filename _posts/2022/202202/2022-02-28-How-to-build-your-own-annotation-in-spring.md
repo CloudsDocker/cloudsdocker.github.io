@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_jpa_springdata.png
 title:  How to build your own annotation in spring
 date: 2022-02-28
 tags:

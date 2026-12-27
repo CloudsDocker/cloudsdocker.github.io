@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/find-non-empty-json-value-in-mysql.jpg
 title:  How to find non-empty json value in mysql
 date: 2023-02-23
 tags:

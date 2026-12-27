@@ -1,7 +1,5 @@
 ---
 title: 三道门：MWAA 权限错误解析与修复
-header:
-    image: /assets/images/bg_raw/BingWallpaper (14).jpg
 date: 2026-10-22
 tags:
  - airflow

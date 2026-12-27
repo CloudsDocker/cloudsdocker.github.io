@@ -1,7 +1,5 @@
 ---
 title: 谷歌地图里面照片的评论和照片在华为手机里面显示不出来
-header:
-    image: /assets/images/HD_google_map_no_reviews_huawai.jpg
 date: 2022-10-18
 tags:
  - Google

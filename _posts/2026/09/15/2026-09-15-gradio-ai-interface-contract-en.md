@@ -1,7 +1,5 @@
 ---
 title: Gradio Isn’t a Next.js Replacement—It’s a Different Contract for AI Interfaces
-header:
-    image: /assets/images/bg_raw/BingWallpaper (3).png
 date: 2026-09-15
 tags:
  - gradio

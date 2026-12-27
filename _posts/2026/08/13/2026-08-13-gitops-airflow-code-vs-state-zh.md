@@ -1,7 +1,5 @@
 ---
 title: 为什么你改一下 ConfigMap，整个 Airflow 集群就跟着重启？
-header:
-    image: /assets/images/2024/05/17/header.jpg
 date: 2026-08-13
 tags:
  - airflow

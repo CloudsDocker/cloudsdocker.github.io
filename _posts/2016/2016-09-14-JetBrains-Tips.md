@@ -1,7 +1,5 @@
 ---
 title: JetBrains/IntelliJ tips
-header:
-    image: /assets/images/hd_intellij_tips.png
 date: 2021-09-14
 tags:
  - Coding 

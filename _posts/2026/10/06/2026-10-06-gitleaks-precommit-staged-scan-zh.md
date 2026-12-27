@@ -1,7 +1,5 @@
 ---
 title: 预提交安全：Gitleaks 深度拆解
-header:
-    image: /assets/images/bg_raw/BB1msB1N.jpg
 date: 2026-10-06
 tags:
  - gitleaks

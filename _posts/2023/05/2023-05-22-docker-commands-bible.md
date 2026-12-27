@@ -1,7 +1,5 @@
 ---
 title: docker-commands-bible
-header:
-    image: /assets/images/docker-commands-bible.jpg
 date: 2023-05-22
 tags:
 - Docker

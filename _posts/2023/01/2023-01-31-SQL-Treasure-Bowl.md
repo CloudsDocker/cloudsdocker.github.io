@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/treasure_bowl_sql.jpg
 title:  Treasure Bowl for SQL, helpful for your daily database jobs
 date: 2023-01-31
 tags:

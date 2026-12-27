@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_gradle_errors.png
 title:  Bible blog for most commonly found Gradle errors
 date: 2022-03-23
 tags:

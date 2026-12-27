@@ -1,7 +1,5 @@
 ---
 title: Unlocking Network Secrets A MacBook Traceroute Tutorial
-header:
-    image: /assets/images/refind-java-SOLID-principles.jpg
 date: 2023-08-07
 tags:
 - Networking

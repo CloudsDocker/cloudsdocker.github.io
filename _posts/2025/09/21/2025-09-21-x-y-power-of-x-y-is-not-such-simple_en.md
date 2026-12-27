@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_jpa_col.png
 title:  x y power of x y is not such simple
 date: 2025-09-21
 tags:

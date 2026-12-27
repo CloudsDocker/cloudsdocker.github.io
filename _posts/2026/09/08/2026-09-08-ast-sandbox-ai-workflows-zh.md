@@ -1,7 +1,5 @@
 ---
 title: 薄执行层，厚安全能力：我们如何为 AI 工作流构建 AST 沙箱
-header:
-    image: /assets/images/hd_aws_certificat.png
 date: 2026-09-08
 tags:
  - ai-agents

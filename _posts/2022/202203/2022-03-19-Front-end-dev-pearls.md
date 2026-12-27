@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_front_end.jpg
 title:  Pearls in Front end development
 date: 2022-03-19
 tags:

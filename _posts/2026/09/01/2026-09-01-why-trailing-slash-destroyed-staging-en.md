@@ -1,7 +1,5 @@
 ---
 title: Why a single trailing slash destroyed our staging environment
-header:
-    image: /assets/images/why_use_mid=(low_+_high)_div_2_but_not_(high-low)_div_2.jpg
 date: 2026-09-01
 tags:
  - unix

@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_cpu_system_info_aws.jpg
 title:  Maximum Subarray Problem A Deep Dive Evolution of Maximum Subarray Problem Thinking
 date: 2025-09-22
 tags:

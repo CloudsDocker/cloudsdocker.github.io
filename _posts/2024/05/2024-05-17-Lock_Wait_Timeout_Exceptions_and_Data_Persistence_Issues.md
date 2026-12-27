@@ -1,7 +1,5 @@
 ---
 title: Lock Wait Timeout Exceptions and Data Persistence Issues in Spring Boot and Hibernate
-header:
-    image: /assets/images/2024/05/17/header.jpg
 date: 2024-05-17
 tags:
 - Java

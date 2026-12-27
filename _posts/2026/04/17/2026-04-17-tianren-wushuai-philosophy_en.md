@@ -1,7 +1,5 @@
 ---
 title: "The Crown Never Lasts: A 2,500-Year-Old Warning System for Your Career"
-header:
-    image: /assets/images/swan.jpg
 date: 2026-04-17
 tags:
  - philosophy

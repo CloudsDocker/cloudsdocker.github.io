@@ -1,6 +1,4 @@
 ---
-header:
-image: /assets/images/hd_magic_micronaut_jpa.jpg
 title: Is Fibonacci sequence that starts with 0 or 1
 date: 2023-02-09
 tags:

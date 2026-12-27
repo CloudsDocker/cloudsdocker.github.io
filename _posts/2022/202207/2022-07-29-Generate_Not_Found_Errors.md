@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_cannot_find_symbol_generated.jpg
 title:  Cannot find symbol class Generated or var
 date: 2022-07-29
 tags:

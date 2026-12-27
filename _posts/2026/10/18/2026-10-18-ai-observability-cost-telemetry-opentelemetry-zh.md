@@ -1,7 +1,5 @@
 ---
 title: 全球顶尖团队如何平衡AI可观测性与成本？
-header:
-    image: /assets/images/hd_cpu_system_info_aws.jpg
 date: 2026-10-18
 tags:
  - ai

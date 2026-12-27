@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_mvn_skip_tests.png
 title:  "When Azure CLI Met RHEL EUS: A Tale of Two Repositories"
 date: 2025-08-03
 tags:

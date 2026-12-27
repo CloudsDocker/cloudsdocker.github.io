@@ -1,7 +1,5 @@
 ---
 title: 同一行报错，五种命运：一次 MWAA 插件加载的解剖
-header:
-    image: /assets/images/how_to_save_expect_script_run_output_to_file_locally.jpg
 date: 2026-10-07
 tags:
  - airflow

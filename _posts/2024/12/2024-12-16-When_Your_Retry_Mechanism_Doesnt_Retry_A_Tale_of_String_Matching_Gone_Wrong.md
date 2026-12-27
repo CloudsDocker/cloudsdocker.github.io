@@ -1,7 +1,5 @@
 ---
 title: When Your Retry Mechanism Doesn't Retry - A Tale of String Matching Gone Wrong
-header:
-    image: /assets/images/compile-error-java-kotlin-coexist-project-in-intellij.jpg
 date: 2024-12-16
 tags:
 - Python

@@ -1,7 +1,5 @@
 ---
 title: Useful Shortcut Tips for MacBook Office Workers
-header:
-    image: /assets/images/useful_shortcut_tips_for_macbook_office_workers.jpg
 date: 2023-06-05
 tags:
 - AI

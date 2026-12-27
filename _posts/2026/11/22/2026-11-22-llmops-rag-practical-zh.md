@@ -1,7 +1,5 @@
 ---
 title: LLMOps 实战 05：一个说得清每一步的 RAG
-header:
-    image: /assets/images/hd_grass_roll.png
 date: 2026-11-22
 tags:
  - rag

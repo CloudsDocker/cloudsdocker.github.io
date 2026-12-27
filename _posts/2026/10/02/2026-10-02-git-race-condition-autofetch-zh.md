@@ -1,7 +1,5 @@
 ---
 title: 明明只有一个分支，为什么 Git 报错 Cannot fast-forward to multiple branches？
-header:
-    image: /assets/images/bg/20251014_150456.jpg
 date: 2026-10-02
 tags:
  - git

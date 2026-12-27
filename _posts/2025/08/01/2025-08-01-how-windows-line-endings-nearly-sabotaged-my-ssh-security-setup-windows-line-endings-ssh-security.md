@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_mvn_skip_tests.png
 title:  How Windows Line Endings Nearly Sabotaged My SSH Security Setup Windows Line Endings SSH Security
 date: 2025-08-01
 tags:

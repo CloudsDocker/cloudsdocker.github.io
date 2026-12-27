@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_geode_ordinal.png
 title:  Gemfire Geode Error on Peer or client version with ordinal xx not supported. Highest known version is 1.12.1 Client
 date: 2022-04-27
 tags:

@@ -1,7 +1,5 @@
 ---
 title: Can You Find Every Blocked, Review-Ready PR in Under a Minute?
-header:
-    image: /assets/images/bg_raw/BB1msIHt.jpg
 date: 2026-10-01
 tags:
  - github-cli

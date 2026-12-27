@@ -1,7 +1,5 @@
 ---
 title: 看完《夜王》，我终于理解了：AI 焦虑不是技术问题，而是价值证明问题
-header:
-    image: /assets/images/bg_raw/BingWallpaper (10).jpg
 date: 2026-09-18
 tags:
  - ai

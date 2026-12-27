@@ -1,7 +1,5 @@
 ---
 title: 揭秘 LLMOps 进阶技巧：如何将 Guardrail 深度嵌入 Agent 的“生命周期”
-header:
-    image: /assets/images/bg/adfasdfasdf.jpg
 date: 2026-11-28
 tags:
  - llmops

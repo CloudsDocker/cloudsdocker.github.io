@@ -1,7 +1,5 @@
 ---
 title: 'Developer''s Darkest Hour: When Git Locks Become Lethal Traps in the Process Table'
-header:
-    image: /assets/images/bg_raw/BingWallpaper (11).jpg
 date: 2026-10-12
 tags:
  - git

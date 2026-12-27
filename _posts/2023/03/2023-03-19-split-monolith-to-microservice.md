@@ -1,7 +1,5 @@
 ---
 title: Splitting A Monolithic Application Into Microservices
-header:
-image: /assets/images/how_to_transform_monolith_to_microservice.jpg
 date: 2023-03-19
 tags:
 - JFR

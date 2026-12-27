@@ -1,7 +1,5 @@
 ---
 title: 10 Essential Tech Pillars for Rapid AI Portal Deployment
-header:
-    image: /assets/images/bg_raw/BingWallpaper (12).jpg
 date: 2026-10-06
 tags:
  - infrastructure-as-code

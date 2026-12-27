@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/what-is-default-logic-in-python-try-except-else.jpg
 title: What is default logic in python try except else
 date: 2023-02-18
 tags:

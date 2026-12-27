@@ -1,7 +1,5 @@
 ---
 title: 为什么你的 RAG 永远读不懂财报？
-header:
-    image: /assets/images/How_to_Test_Logging_Output_in_JUnit.jpg
 date: 2026-09-07
 tags:
  - RAG

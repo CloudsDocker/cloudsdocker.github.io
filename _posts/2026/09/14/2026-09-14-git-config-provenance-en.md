@@ -1,7 +1,5 @@
 ---
 title: 'The Missing Git Security Skill: Inspect Config Provenance, Not Just Values'
-header:
-    image: /assets/images/bg_raw/BB1msBay.jpg
 date: 2026-09-14
 tags:
  - git

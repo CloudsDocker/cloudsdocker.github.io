@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_mvn_skip_tests.png
 title:  Single vs Double precisions, float vs double data type
 date: 2022-02-02
 tags:

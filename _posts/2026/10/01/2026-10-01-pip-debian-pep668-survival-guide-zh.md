@@ -1,7 +1,5 @@
 ---
 title: 三招破解Pip与Debian系统更新的生死战
-header:
-    image: /assets/images/bg/20251014_150500.jpg
 date: 2026-10-01
 tags:
  - python

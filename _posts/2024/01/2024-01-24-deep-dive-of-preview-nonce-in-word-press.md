@@ -1,7 +1,5 @@
 ---
 title: Deep dive for word press preview nonce
-header:
-    image: /assets/images/Deep_dive_for_word_press_preview_nonce.jpg
 date: 2024-01-24
 tags:
 - WordPress

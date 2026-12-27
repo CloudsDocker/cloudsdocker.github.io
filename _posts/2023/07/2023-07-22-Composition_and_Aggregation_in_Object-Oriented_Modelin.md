@@ -1,7 +1,5 @@
 ---
 title: Composition and Aggregation in Object-Oriented Modeling
-header:
-    image: /assets/images/Composition_and_aggregation_In_object-oriented_modeling.jpg
 date: 2023-07-22
 tags:
 - Software Enginnering

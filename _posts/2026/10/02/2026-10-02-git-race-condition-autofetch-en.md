@@ -1,7 +1,5 @@
 ---
 title: '"fatal: Cannot fast-forward to multiple branches."'
-header:
-    image: /assets/images/bg/20251014_150456.jpg
 date: 2026-10-02
 tags:
  - git

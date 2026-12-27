@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_algo_big_H.png
 title:  Code to draw a Big H with all stars
 date: 2022-02-08
 tags:

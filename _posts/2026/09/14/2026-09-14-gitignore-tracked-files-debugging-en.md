@@ -1,7 +1,5 @@
 ---
 title: Why Is Git Still Tracking a File I Ignored?
-header:
-    image: /assets/images/bg_raw/BingWallpaper (1).png
 date: 2026-09-14
 tags:
  - git

@@ -1,7 +1,5 @@
 ---
 title: 别再凭直觉加斜杠：终结 Snowflake 正则表达式的玄学报错
-header:
-    image: /assets/images/hd_grass_roll.png
 date: 2026-09-28
 tags:
  - snowflake

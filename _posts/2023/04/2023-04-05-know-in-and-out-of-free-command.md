@@ -1,7 +1,5 @@
 ---
 title: know in and out of free command
-header:
-    image: /assets/images/GoogleMap_missing_JPN.jpg
 date: 2023-04-05
 tags:
 - linux

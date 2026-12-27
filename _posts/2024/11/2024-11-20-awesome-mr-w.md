@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/yarn_npm_install.jpg
 title: awesome mr W
 date: 2024-11-29
 tags:

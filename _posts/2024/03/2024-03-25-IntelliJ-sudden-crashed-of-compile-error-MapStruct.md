@@ -1,7 +1,5 @@
 ---
 title: IntelliJ sudden crashed of compile error MapStruct or Kotlin
-header:
-    image: /assets/images/BangkokCircle_ROW8678634220_UHD.jpeg
 date: 2024-03-25
 tags:
 - Java

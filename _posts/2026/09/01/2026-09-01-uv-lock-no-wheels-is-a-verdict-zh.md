@@ -1,7 +1,5 @@
 ---
 title: 缺 Rust 编译器？先别 rustup，去读 uv.lock
-header:
-    image: /assets/images/hd_linux_tips.jpg
 date: 2026-09-01
 tags:
  - python

@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_vscode_shortcuts.png
 title:  The Great Node.js Version War Node.js version war survival guide Terminally confused
 date: 2025-08-13
 tags:

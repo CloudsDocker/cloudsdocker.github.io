@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_leetcode_tips.jpg
 title:  Git Mastering Git Unstaging Confidence
 date: 2025-08-11
 tags:

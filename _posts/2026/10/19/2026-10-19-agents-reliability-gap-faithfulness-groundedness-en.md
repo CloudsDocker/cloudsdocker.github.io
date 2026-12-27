@@ -1,8 +1,6 @@
 ---
 title: 'When Agents Follow Instructions but Still Get It Wrong: The Reliability Gap Between
   Faithfulness and Groundedness'
-header:
-    image: /assets/images/xpath-playground-best-practices.jpg
 date: 2026-10-19
 tags:
  - ai

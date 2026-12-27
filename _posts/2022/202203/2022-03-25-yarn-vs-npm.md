@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/yarn_npm_install.jpg
 title:  Tell me difference of yarn install and npm install in short answer
 date: 2022-03-25
 tags:

@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_sql_auth.png
 title:  sparse dot product tech sparse dot product thinking
 date: 2025-09-19
 tags:

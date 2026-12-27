@@ -1,7 +1,5 @@
 ---
 title: 'LLMOps in Practice 05: A RAG That Explains Every Step'
-header:
-    image: /assets/images/hd_grass_roll.png
 date: 2026-11-22
 tags:
  - rag

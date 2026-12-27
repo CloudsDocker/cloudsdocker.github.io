@@ -1,7 +1,5 @@
 ---
 title: Every sleep in Your Deploy Script Is a Lie
-header:
-    image: /assets/images/hd_kubenetes_bamboo_deployment.png
 date: 2026-04-30
 tags:
  - bash

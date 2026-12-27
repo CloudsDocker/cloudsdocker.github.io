@@ -1,7 +1,5 @@
 ---
 title: Who Is Running On Port 8080
-header:
-    image: /assets/images/hd_linux_tips.jpg
 date: 2023-05-02
 tags:
 - AI

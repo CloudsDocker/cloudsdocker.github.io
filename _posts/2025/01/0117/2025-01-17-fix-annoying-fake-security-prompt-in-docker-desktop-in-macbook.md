@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_magic_micronaut_jpa.jpg
 title:  fix annoying fake security prompt in docker desktop in macbook
 date: 2025-01-17
 tags:

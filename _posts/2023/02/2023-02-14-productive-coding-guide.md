@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/productive_coding_guide.png
 title:  Guide to code productively, get more time back for you
 date: 2023-02-14
 tags:

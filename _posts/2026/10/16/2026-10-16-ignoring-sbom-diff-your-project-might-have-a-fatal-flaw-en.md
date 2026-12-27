@@ -1,7 +1,5 @@
 ---
 title: Ignoring SBOM Diff? Your Project Might Have a Fatal Flaw!
-header:
-    image: /assets/images/know-git-symbolic-ref-as-guru.jpg
 date: 2026-10-16
 tags:
  - tech

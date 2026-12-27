@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_wait_in_java.png
 title:  let index tricky let index presum
 date: 2025-10-14
 tags:

@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_magic_micronaut_jpa.jpg
 title:  How to fix most permission issues when using Git
 date: 2023-01-25
 tags:

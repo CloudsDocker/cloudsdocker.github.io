@@ -1,7 +1,5 @@
 ---
 title: 你的静态分析工具还在用过时的规则？
-header:
-    image: /assets/images/bg_raw/BingWallpaper (4).jpg
 date: 2026-09-29
 tags:
  - python

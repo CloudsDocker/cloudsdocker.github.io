@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/master-cglib-in-java.jpg
 title:  master-cglib-in-java
 date: 2023-02-23
 tags:

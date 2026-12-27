@@ -1,7 +1,5 @@
 ---
 title: 最后一行在撒谎：一次 SSH 反向隧道 Connection refused 的根因追踪
-header:
-    image: /assets/images/bg_raw/BingWallpaper (7).jpg
 date: 2026-11-18
 tags:
  - ssh

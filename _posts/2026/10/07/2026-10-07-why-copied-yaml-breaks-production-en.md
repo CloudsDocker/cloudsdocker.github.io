@@ -1,7 +1,5 @@
 ---
 title: Why Does Copying the AI Gateway's YAML Always Break in Production?
-header:
-    image: /assets/images/expect-script-is-your-secret-to-productivity.jpg
 date: 2026-10-07
 tags:
  - architecture

@@ -1,7 +1,5 @@
 ---
 title: The Schema That Broke Compliance
-header:
-    image: /assets/images/hd_groovy.jpg
 date: 2026-09-07
 tags:
  - data engineering

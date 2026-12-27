@@ -1,7 +1,5 @@
 ---
 title: "那个从没跑过一次的 CI 自动化构造脚本写的检查任务,给了我们一个假的绿色对勾"
-header:
-    image: /assets/images/hd_containers.png
 date: 2026-08-04
 tags:
  - python

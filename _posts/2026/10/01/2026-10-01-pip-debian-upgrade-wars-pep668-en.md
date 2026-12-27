@@ -1,7 +1,5 @@
 ---
 title: Three Smart Tricks to Beat Pip and Debian Upgrade Wars
-header:
-    image: /assets/images/bg_raw/BingWallpaper (6).png
 date: 2026-10-01
 tags:
  - python

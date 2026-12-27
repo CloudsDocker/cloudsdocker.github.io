@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/truststore_vs_keystore.jpg
 title:  Tell me difference of truststore and keystore in short answer
 date: 2022-04-11
 tags:

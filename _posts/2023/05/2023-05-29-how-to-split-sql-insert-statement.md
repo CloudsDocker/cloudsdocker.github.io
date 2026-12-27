@@ -1,7 +1,5 @@
 ---
 title: How To Split Sql Insert Statement
-header:
-    image: /assets/images/how-to-split-sql-insert-statement.jpg
 date: 2023-05-29
 tags:
 - Regular Expression

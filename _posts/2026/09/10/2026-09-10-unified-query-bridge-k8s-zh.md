@@ -1,7 +1,5 @@
 ---
 title: 从 Pod 编排到数据互联：基于 K8s 与 Snowflake 打造下一代异构查询桥梁实践
-header:
-    image: /assets/images/hd_mvn_skip_tests.png
 date: 2026-09-10
 tags:
  - kubernetes

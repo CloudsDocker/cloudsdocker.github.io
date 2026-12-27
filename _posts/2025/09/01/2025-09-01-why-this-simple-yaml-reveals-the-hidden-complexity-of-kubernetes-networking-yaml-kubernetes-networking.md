@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_wait_in_java.png
 title:  Why This Simple YAML Reveals the Hidden Complexity of Kubernetes Networking YAML Kubernetes networking
 date: 2025-09-01
 tags:

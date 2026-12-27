@@ -1,7 +1,5 @@
 ---
 title: "Git Bash on Windows: The MSYS Path Conversion Pitfall"
-header:
-    image: /assets/images/expect-script-is-your-secret-to-productivity.jpg
 date: 2026-04-30
 tags:
  - bash

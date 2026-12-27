@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_never_ending_gradle.png
 title:  99%的开发者都算错-7%3：普通与资深工程师的认知鸿沟
 date: 2025-09-16
 tags:

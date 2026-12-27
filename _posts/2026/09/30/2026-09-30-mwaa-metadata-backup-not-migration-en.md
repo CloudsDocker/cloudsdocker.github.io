@@ -1,7 +1,5 @@
 ---
 title: Your Nightly Backup DAG Schedules Nightly Downtime
-header:
-    image: /assets/images/hd_state_machine.png
 date: 2026-09-30
 tags:
  - aws

@@ -1,7 +1,5 @@
 ---
 title: AI 跑过的命令，不等于可复制
-header:
-    image: /assets/images/bg_raw/BingWallpaper (6).jpg
 date: 2026-10-09
 tags:
  - ai

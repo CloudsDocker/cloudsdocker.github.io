@@ -1,7 +1,5 @@
 ---
 title: pip-install-behind-proxy
-header:
-    image: /assets/images/GoogleMap_missing_JPN.jpg
 date: 2023-04-12
 tags:
 - proxy

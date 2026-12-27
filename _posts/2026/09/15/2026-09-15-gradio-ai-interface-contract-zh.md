@@ -1,7 +1,5 @@
 ---
 title: Gradio 不是另一个 Next.js：AI 应用的前端边界，正在被重新定义
-header:
-    image: /assets/images/bg_raw/BingWallpaper (3).png
 date: 2026-09-15
 tags:
  - gradio

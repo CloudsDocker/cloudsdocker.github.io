@@ -1,7 +1,5 @@
 ---
 title: 多智能体总会“听话”吗？拆解忠实性与依据性，找到可靠性的真正边界
-header:
-    image: /assets/images/xpath-playground-best-practices.jpg
 date: 2026-10-19
 tags:
  - ai

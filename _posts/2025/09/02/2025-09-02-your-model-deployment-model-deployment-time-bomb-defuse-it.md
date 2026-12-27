@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_never_ending_gradle.png
 title:  你的模型部署策略，可能正将你拖入“推理地狱”。以下是逃离路线图
 date: 2025-09-02
 tags:

@@ -1,7 +1,5 @@
 ---
 title: Understanding Confusion Matrix in WEKA
-header:
-    image: /assets/images/understanding_confusion_matrix_in_weka.jpg
 date: 2023-06-10
 tags:
 - AI

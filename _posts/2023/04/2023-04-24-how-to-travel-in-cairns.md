@@ -1,7 +1,5 @@
 ---
 title: how-to-travel-in-cairns
-header:
-image: /assets/images/how-to-travel-in-cairns.jpg
 date: 2023-04-24
 tags:
 - travel

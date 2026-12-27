@@ -1,7 +1,5 @@
 ---
 title: "第二次 Ctrl-C 之后，几百刀的实验结果变成了一个坏掉的 JSON"
-header:
-    image: /assets/images/hd_FileNotFoundException.png
 date: 2026-08-18
 tags:
  - python

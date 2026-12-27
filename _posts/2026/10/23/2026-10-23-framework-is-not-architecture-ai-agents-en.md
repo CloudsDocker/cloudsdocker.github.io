@@ -1,7 +1,5 @@
 ---
 title: 'Frameworks Are Not Architecture: Why Copy-Pasting AI Demos Amplifies Production Chaos'
-header:
-    image: /assets/images/hd_containers.png
 date: 2026-10-23
 tags:
  - ai

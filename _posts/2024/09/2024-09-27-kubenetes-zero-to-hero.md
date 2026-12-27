@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/yarn_npm_install.jpg
 title: Kubenetes Zero to Hero
 date: 2024-09-27
 tags:

@@ -1,7 +1,5 @@
 ---
 title: Streamline Your Workflow by Fastest way to run Maven Builds with a Keyboard Shortcut in IntelliJ
-header:
-    image: /assets/images/2024/04/04/header.jpg
 date: 2024-04-04
 tags:
 - Java

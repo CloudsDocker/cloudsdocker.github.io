@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_mvn_skip_tests.png
 title:  Configuring List Variables in HCP Terraform Cloud
 date: 2025-04-22
 tags:

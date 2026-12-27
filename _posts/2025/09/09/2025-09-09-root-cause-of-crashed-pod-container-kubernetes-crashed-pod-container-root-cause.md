@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_linux_tips.jpg
 title:  🔍 容器崩溃迷雾重重？kubectl logs --previous 解密：如何揪出 Kubernetes 中那些"消失的"致命错误！
 date: 2025-09-09
 tags:

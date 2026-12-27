@@ -1,7 +1,5 @@
 ---
 title: Deferrable Operators in Apache Airflow - Free Your Workers
-header:
-    image: /assets/images/swan.jpg
 date: 2026-04-07
 tags:
  - airflow

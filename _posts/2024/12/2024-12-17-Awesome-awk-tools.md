@@ -1,7 +1,5 @@
 ---
 title: Awesome-awk-tools Simplicity is the ultimate sophistication
-header:
-    image: /assets/images/2024/04/04/header.jpg
 date: 2024-12-17
 tags:
 - Java

@@ -1,7 +1,5 @@
 ---
 title: Why Hibernate Still Logs SQL Even When Disabled in application.yaml
-header:
-    image: /assets/images/2024/04/04/header.jpg
 date: 2024-05-01
 tags:
 - Java

@@ -5,8 +5,6 @@ tags:
  - Financial
  - Debts
 toc: true
-header:
-    image: /assets/images/hd_header.jpg
 ---
 
 # Summary

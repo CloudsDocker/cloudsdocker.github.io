@@ -1,7 +1,5 @@
 ---
 title: 'Stop Trial-and-Error Escaping: Fix Snowflake Regex Matching for Good'
-header:
-    image: /assets/images/bg_raw/BingWallpaper.png
 date: 2026-09-28
 tags:
  - snowflake

@@ -1,7 +1,5 @@
 ---
 title: Agent Graph 的状态管理陷阱：从全局杂物袋到确定性状态机
-header:
-    image: /assets/images/hd_state_machine.png
 date: 2026-10-24
 tags:
  - ai

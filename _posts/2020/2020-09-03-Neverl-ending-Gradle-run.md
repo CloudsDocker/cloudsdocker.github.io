@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_never_ending_gradle.png
 title: Gradle build stuck
 date: 2022-01-10
 tags:

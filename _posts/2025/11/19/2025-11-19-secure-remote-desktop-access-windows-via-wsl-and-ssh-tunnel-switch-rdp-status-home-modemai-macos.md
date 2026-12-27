@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_test_spring_state_machine.png
 title:  Secure Remote Desktop Access Windows via WSL and SSH Tunnel switch RDP status home modemai macOS
 date: 2025-11-19
 tags:

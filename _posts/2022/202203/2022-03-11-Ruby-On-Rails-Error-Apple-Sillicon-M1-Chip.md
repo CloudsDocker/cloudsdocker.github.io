@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_ruby_on_rails_error.jpg
 title:  Failed to install gem in Mac, incompatible architecture and missing psych
 date: 2022-03-11
 tags:

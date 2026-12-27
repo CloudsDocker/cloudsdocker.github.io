@@ -1,7 +1,5 @@
 ---
 title: "One Ctrl-C Turned a Six-Hour Experiment Into a Corrupt JSON File"
-header:
-    image: /assets/images/hd_FileNotFoundException.png
 date: 2026-08-18
 tags:
  - python

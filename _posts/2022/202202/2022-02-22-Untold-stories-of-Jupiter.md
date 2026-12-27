@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_jupiter.png
 title:  Untold stories for Jupiter, any differences JUnit 5 vs Junit 4
 date: 2022-02-22
 tags:

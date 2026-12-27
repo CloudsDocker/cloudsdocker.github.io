@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_bootstrap_logging_springboot.png
 title: How logging system Bootstrapped in Spring Boot Application
 date: 2021-12-21
 tags:

@@ -1,7 +1,5 @@
 ---
 title: Difference Between Using Ribbon And A Load Balancer
-header:
-image: /assets/images/spring_cloud_master.jpg
 date: 2023-03-19
 tags:
 - JFR

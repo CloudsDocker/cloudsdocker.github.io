@@ -1,7 +1,5 @@
 ---
 title: Why Your Disposable Lock Container Needs a Login Shell and an Inode Mount
-header:
-    image: /assets/images/bg_raw/BingWallpaper (4).png
 date: 2026-10-04
 tags:
  - docker

@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_bootstrap_logging_springboot.png
 title:  TLS deep dive TLS in HTTPS certificate
 date: 2025-09-16
 tags:

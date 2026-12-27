@@ -1,7 +1,5 @@
 ---
 title: 'Unmasking the IDNA Phantom: The Fat Skills Needed to Debug Pipenv Two-Phase Locks'
-header:
-    image: /assets/images/bg_raw/BingWallpaper (9).jpg
 date: 2026-10-07
 tags:
  - pipenv

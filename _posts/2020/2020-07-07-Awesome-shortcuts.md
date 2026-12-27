@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_shortcuts.png
 date: 2022-04-16
 title: Awesome Shortcuts to boost productivity
 permalink: /blogs/tech/en/awesome_shortcuts_to_boost_productivity

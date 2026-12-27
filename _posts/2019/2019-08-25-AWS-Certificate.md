@@ -1,7 +1,5 @@
 ---
 layout: single
-header:
-    image: /assets/images/hd_aws_certificat.png
 title: How to ace AWS certification just like play a game
 date: 2022-02-10
 tags:

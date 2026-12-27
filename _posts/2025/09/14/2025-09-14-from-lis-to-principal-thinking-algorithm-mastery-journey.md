@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_state_machine.png
 title: 从LIS看Principal深度思考：算法不是背答案，而是修炼思考方式的武功秘籍
 date: 2025-09-14
 tags:

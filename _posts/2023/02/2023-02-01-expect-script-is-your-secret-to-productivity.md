@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/expect-script-is-your-secret-to-productivity.jpg
 title:  To increase your productivity 10 times, learn expect and read this blog
 date: 2023-02-01
 tags:

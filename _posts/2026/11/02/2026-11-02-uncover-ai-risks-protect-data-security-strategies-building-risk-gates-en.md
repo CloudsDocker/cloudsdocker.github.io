@@ -1,7 +1,5 @@
 ---
 title: 'Uncover AI Risks, Protect Data Security: Strategies for Building Risk Gates'
-header:
-    image: /assets/images/hd_vscode_shortcuts.png
 date: 2026-11-02
 tags:
  - ai-engineering

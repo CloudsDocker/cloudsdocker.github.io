@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_mvn_skip_tests.png
 title:  handle custom script azure extension
 date: 2025-05-20
 tags:

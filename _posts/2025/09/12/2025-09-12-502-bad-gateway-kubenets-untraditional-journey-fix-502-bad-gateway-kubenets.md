@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_jupiter.png
 title:  502不是浪漫的520，当502遇上Kubernetes：一次深度调试的思维之旅
 date: 2025-09-12
 tags:

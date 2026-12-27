@@ -1,7 +1,5 @@
 ---
 title: Understanding Python's Late Binding Behavior  A Deep Dive
-header:
-    image: /assets/images/Understanding_Python_s_Late_Binding_Behavior__A_Deep_Dive.jpg
 date: 2023-07-09
 tags:
 - Python

@@ -1,7 +1,5 @@
 ---
 title: "The CI Check That Never Ran Once Gave Us a Fake Green Checkmark"
-header:
-    image: /assets/images/hd_containers.png
 date: 2026-08-04
 tags:
  - python

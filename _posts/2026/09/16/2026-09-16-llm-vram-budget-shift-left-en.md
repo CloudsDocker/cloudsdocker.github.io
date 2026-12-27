@@ -1,7 +1,5 @@
 ---
 title: The Goal of Troubleshooting Is to Make Troubleshooting Unnecessary
-header:
-    image: /assets/images/hd_cpu_system_info_aws.jpg
 date: 2026-09-16
 tags:
  - llm

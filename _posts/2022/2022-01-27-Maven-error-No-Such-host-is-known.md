@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_booster_does3.png
 title:  Maven error and solution on No such host is known 
 date: 2022-01-27
 tags:

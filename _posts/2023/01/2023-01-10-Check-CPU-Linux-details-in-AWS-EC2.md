@@ -1,6 +1,4 @@
 ---
-header:
-    image: /assets/images/hd_cpu_system_info_aws.jpg
 title:  How to check your CPU model and Linux distribution in your AWS VM
 date: 2023-01-10
 tags:
