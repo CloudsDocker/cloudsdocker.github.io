@@ -10,7 +10,7 @@ tags:
 =================================================
 
 - git config --global user.name "Todd Zhang"
-- git config --global user.email phray.zhang@gmail.com
+- git config --global user.email you@example.com
 - git config --list
 - git clone https://github.com/todzhanglei/todzhanglei.github.io 
 - git config --global credential.helper cache

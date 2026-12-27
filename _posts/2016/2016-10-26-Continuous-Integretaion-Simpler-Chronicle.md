@@ -93,11 +93,7 @@ CI(Continuous Integration) 持续集成起源于 XP(极限编程)与 TDD (Test D
 如果有什么问题或者想要跟我讨论，请通过如下方式找到我。
 
 ## 联系我：
-* phray.zhang@gmail.com (email/邮件，whatsapp, linkedin)
-* helloworld_2000 (wechat/微信)
 * [github](https://github.com/CloudsDocker/)
-* [简书 jianshu]（http://www.jianshu.com/users/a9e7b971aafc）
-* 微信公众号：vibex
 * [webo/微博](http://weibo.com/cloudsdocker): cloudsdocker
 
 # Reference

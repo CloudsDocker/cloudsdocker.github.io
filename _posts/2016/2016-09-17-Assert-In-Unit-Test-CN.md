@@ -77,12 +77,8 @@ assertThat(123, is("abc")); // 2
 上面说了这么多，是不是感觉平时经常使用的一个看似简简单单的Assert还有不少的东西可以深挖一下滴。这个只是抛砖引玉，如果大家还有什么点子或建议请使用下面的方式。
 
 > 联系我：
-* phray.zhang@gmail.com (email/邮件，whatsapp, linkedin)
-* helloworld_2000 (wechat/微信)
 * [blog on github pages](http://cloudsdocker.github.io)
-* [简书 jianshu](http://www.jianshu.com/users/a9e7b971aafc/latest_articles)
 * [github](https://github.com/CloudsDocker/)
-* 微信公众号：vibex
 
 ### Reference:
 

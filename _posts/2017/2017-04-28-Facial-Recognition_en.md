@@ -144,8 +144,6 @@ cd pyFacialRecognition
 You can access [my blog](http://cloudsdocker.github.io/2016/12/11/2016-11-22-Facial-Recognition_en/). Any comments/suggestions, feel free to contact me.
 
 ## Contact me：
-* phray.zhang@gmail.com (email，whatsapp, linkedin)
-* helloworld_2000 (wechat)
 * weibo: cloudsdocker
 * [github](https://github.com/CloudsDocker/)
 * [jianshu](http://www.jianshu.com/users/a9e7b971aafc)
