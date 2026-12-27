@@ -18,7 +18,7 @@ lang: zh
 **我是老王，在大厂摸爬滚打了多年的基础设施工程师。** 今天我不讲枯燥的概念，就用这个差点让我丢了年终奖的血泪故事，带你穿透Kubernetes资源管理的表象，直抵其内核级的运作机制和那些教科书上不会写的陷阱。请你一边看一边思考：**你的资源配置，是在避免问题，还是在为下一次事故埋雷？**
 
 ---
-![K8s_request_vs_limit.png]({{ site.baseurl }}/assets/images/2005/08/K8s_request_vs_limit.png)
+![K8s_request_vs_limit.png]({{ site.baseurl }}/assets/images/2025/08/K8s_request_vs_limit.png)
 
 ## 一、从第一性原理理解：Request和Limit根本不是一回事
 

@@ -125,7 +125,7 @@ SpaceX的工程师展现了真正的系统性思维。他们同时测试实验�
 采用"全链路性能分析法"：
 
 
-![全链路性能分析法]({{ site.baseurl }}/assets/images/2005/08/chart_spaceship_design.png)
+![全链路性能分析法]({{ site.baseurl }}/assets/images/2025/08/chart_spaceship_design.png)
 
 
 ### 第四层对比：完美主义 vs 渐进式改进
